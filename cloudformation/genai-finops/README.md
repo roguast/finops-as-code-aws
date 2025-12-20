@@ -6,7 +6,7 @@ This CloudFormation template is in DRAFT version and may need minor adjustments 
 You can find the original Lambda code and IAM role permissions in the folder.
 
 
-![Architecture Diagram](diagram/genai-finops.png)
+![Architecture Diagram](diagrams/genai-finops.png)
 
 
 ## Prerequisites
@@ -81,5 +81,6 @@ The stack provides three main outputs:
 
 
 This template is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
 
 
