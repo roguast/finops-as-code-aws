@@ -5,6 +5,10 @@ This solution deploys an automated FinOps reporting system using AWS Bedrock, La
 This CloudFormation template is in DRAFT version and may need minor adjustments to run the solution sucessfully. 
 You can find the original Lambda code and IAM role permissions in the folder.
 
+
+![Architecture Diagram](diagram/genai-finops.png)
+
+
 ## Prerequisites
 
 1. AWS Bedrock Model Access must be enabled in your AWS Console
@@ -77,4 +81,5 @@ The stack provides three main outputs:
 
 
 This template is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
 
