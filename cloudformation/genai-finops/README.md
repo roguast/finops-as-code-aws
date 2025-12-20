@@ -2,8 +2,6 @@
 
 This solution deploys an automated FinOps reporting system using AWS Bedrock, Lambda, SNS, and EventBridge.
 
-Solution developed by: Rodrigo Guastalli [Linkedin](https://www.linkedin.com/in/rodrigoberentajguastalli/)
-
 This CloudFormation template is in DRAFT version and may need minor adjustments to run the solution sucessfully. 
 You can find the original Lambda code and IAM role permissions in the folder.
 
@@ -78,5 +76,6 @@ The stack provides three main outputs:
 * Delete IAM Role (assume-role by Lambda) from Payer Account
 
 # License
+
 
 This template is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
